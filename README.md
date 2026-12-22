@@ -26,7 +26,7 @@ Me gusta comprender los problemas desde una perspectiva integral y participar en
 - 🏗️ Experiencia académica trabajando con arquitecturas de microservicios y arquitectura en capas.
 - 📋 En proyectos académicos asumí funciones de Product Owner: elaboración de historias de usuario, gestión de backlog y priorización de tareas mediante Scrumban.
 - 🎓 Fui tutor académico de Análisis y Diseño de Sistemas 1 en la USAC, donde impartí laboratorios y preparé actividades sobre Git, metodologías ágiles, Docker, CI/CD y pruebas de software.
-- 🌱 Actualmente busco una oportunidad como desarrollador de software junior, especialmente en backend o Full Stack.
+- 🌱 Actualmente busco una oportunidad como desarrollador de software junior.
 
 ## 🛠️ Tecnologías y herramientas
 
@@ -40,7 +40,7 @@ Me gusta comprender los problemas desde una perspectiva integral y participar en
 
 **Bases de datos**
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,,oracle,redis,mongodb)
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,oracle,redis,mongodb)
 
 **DevOps, infraestructura y herramientas**
 
