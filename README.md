@@ -54,12 +54,24 @@ Me gusta comprender los problemas desde una perspectiva integral y participar en
 
 ## 📂 Proyectos destacados
 
-### Software Avanzado
+### Software Avanzado — PHARM USAC
+
 [Ver repositorio](https://github.com/Byron7h/Proyecto-SA-B-8)
 
-Sistema web desarrollado con arquitectura de microservicios. Participé en el desarrollo de un microservicio relacionado con producción y órdenes, trabajando en backend, frontend y base de datos. También participé en actividades de integración entre servicios y en el trabajo con API Gateway y comunicación mediante NATS.
+Proyecto académico en equipo para gestionar procesos farmacéuticos mediante una arquitectura de microservicios. Incluye usuarios, inventario, e-commerce, planificación, producción, calidad y notificaciones.
 
-**Tecnologías:** NestJS · TypeScript · React · PostgreSQL · NATS · Docker
+**Mi contribución:**
+
+- Implementé funcionalidades de fórmulas, lotes y órdenes en el microservicio de producción, construyendo su frontend, backend y su base de datos.
+- Integré flujos de producción con el API Gateway y la mensajería NATS.
+- Contribuí al desarrollo de operaciones de inventario y e-commerce en NestJS y React.
+- Integré logging estructurado y métricas en servicios de inventario, usuarios y calidad.
+- Añadí y corregí pruebas unitarias y de integración, y una prueba E2E con Playwright.
+- Documenté arquitectura, contratos, Scrumban y el uso de Kibana.
+
+**Tecnologías del proyecto:** NestJS · TypeScript · React · PostgreSQL · NATS · Docker · Kubernetes · Jest · Playwright
+
+
 
 ### AYD1 – Material de laboratorio
 [Ver repositorio](https://github.com/Byron7h/AYD1-2S-2026)
