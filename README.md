@@ -71,14 +71,21 @@ Proyecto académico en equipo para gestionar procesos farmacéuticos mediante un
 
 **Tecnologías del proyecto:** NestJS · TypeScript · React · PostgreSQL · NATS · Docker · Kubernetes · Jest · Playwright
 
+### Análisis y Diseño de Sistemas 1 — Tutoría y material práctico
 
-
-### AYD1 – Material de laboratorio
 [Ver repositorio](https://github.com/Byron7h/AYD1-2S-2026)
 
-Repositorio de material académico y recursos preparados durante mi experiencia como tutor de Análisis y Diseño de Sistemas 1. Incluye contenidos, ejemplos y actividades prácticas sobre herramientas y fundamentos de ingeniería de software.
+Como tutor académico de Análisis y Diseño de Sistemas 1 en la USAC, diseñé, desarrollé y documenté ejemplos prácticos propios para explicar y aplicar conceptos de ingeniería de software. El repositorio reúne tanto material de análisis y diseño como ejercicios con código y configuraciones reproducibles.
 
-**Temas y herramientas:** Git · GitFlow · Scrum · Kanban · Requerimientos · UML · Docker · Pruebas de software
+**Temas y ejemplos que elaboré:**
+
+- **Análisis y diseño:** core del negocio, casos de uso, requerimientos funcionales y no funcionales, y matrices de trazabilidad.
+- **Metodologías ágiles:** historias de usuario, Product y Sprint Backlogs, tableros Kanban y documentación de eventos Scrum mediante Scrumban.
+- **Desarrollo y calidad:** ejemplos de pruebas unitarias y de integración con Node.js y Python, cobertura, test doubles y pruebas E2E con Cypress.
+- **Diseño de software:** ejemplos de principios SOLID.
+- **Contenedores y CI/CD:** aplicación web de ejemplo con Docker y Docker Compose, más pipelines de GitHub Actions para build, pruebas y despliegue demostrativo.
+
+**Tecnologías y herramientas:** Node.js · Express · Jest · Supertest · Python · FastAPI · pytest · Cypress · Docker · GitHub Actions · PlantUML · Draw.io
 
 ## 📫 Contacto
 
