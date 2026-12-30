@@ -87,6 +87,24 @@ Como tutor académico de Análisis y Diseño de Sistemas 1 en la USAC, diseñé,
 
 **Tecnologías y herramientas:** Node.js · Express · Jest · Supertest · Python · FastAPI · pytest · Cypress · Docker · GitHub Actions · PlantUML · Draw.io
 
+### Análisis y Diseño de Sistemas 2 — Plataforma de gestión de activos de investigación
+
+[Ver documentación y ejemplos técnicos](https://github.com/Byron7h/AYD1-2S-2026/tree/main/Material-AYD2)
+
+Proyecto académico en equipo para diseñar e implementar una plataforma web de gestión de activos de investigación, como artículos, conjuntos de datos, código fuente y documentos técnicos.
+
+**Mi participación:**
+
+- Participé en el análisis de requerimientos y el modelado de casos de uso para los flujos de gestión, revisión y publicación de activos.
+- Elaboré documentación técnica y matrices de trazabilidad para relacionar requerimientos, casos de uso y componentes.
+- Colaboré en el diseño de la arquitectura, incluyendo la separación en capas y el patrón MVC, además de diagramas de bloques y despliegue.
+- Colaboré en la implementación full stack (backend, frontend, base de datos y pruebas) y en la gestión del backlog como Product Owner.
+- La solución contemplaba validación de metadatos, envío de activos a revisión y registro de cambios mediante una bitácora de auditoría.
+
+**Tecnologías:** Node.js · JavaScript · MySQL · GitLab · Docker
+
+> El código fuente completo del proyecto no está publicado; el enlace presenta documentación del análisis y diseño de la arquitectura y una pequeña parte de la implementación.
+
 ## 📫 Contacto
 
 Puedes encontrarme en:
